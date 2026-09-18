@@ -110,8 +110,8 @@ VS Code         Cursor
 
 ---
 
-### ✅ To-Do App — Auth + CRUD
-> User authentication, CRUD operations, status control, and a clean UI.
+### ✅ IHAHIRO APP (e-commerce ecosystem App)
+> buy , sell and also be creators , Payment integration with paypack APIs, Dashboard integration, and a clean UI.
 
 `React` `Node.js` `JWT`
 
